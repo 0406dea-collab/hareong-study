@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19",
+ "updated": "2026-11-26",
  "topics": [
   {
    "subject": "eng",
@@ -8164,6 +8164,379 @@
    "id": "mock-eng-2609"
   },
   {
+   "subject": "eng",
+   "kind": "book",
+   "mock": true,
+   "title": "2027 수능 영어",
+   "order": 5,
+   "basedOn": "2027학년도 대학수학능력시험 영어 홀수형 (시험지를 펴놓고 풀기 · 하령이 실전 응시 · 정답표 없이 Claude가 풀어서 채점, 틀린 문항만 해설)",
+   "topicIds": [],
+   "minutes": 70,
+   "questions": [
+    {
+     "no": "1번",
+     "source": "2027 수능 1번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "2번",
+     "source": "2027 수능 2번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "no": "3번",
+     "source": "2027 수능 3번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "no": "4번",
+     "source": "2027 수능 4번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": null,
+     "explain": "그림 내용 불일치 듣기 문제야. 시험지에 답 표시가 없고 언니가 틀림 표시를 했어. 대본이 없어서 정답은 평가원 정답표로 확인해야 해."
+    },
+    {
+     "no": "5번",
+     "source": "2027 수능 5번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": ""
+    },
+    {
+     "no": "6번",
+     "source": "2027 수능 6번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "7번",
+     "source": "2027 수능 7번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "no": "8번",
+     "source": "2027 수능 8번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "9번",
+     "source": "2027 수능 9번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "10번",
+     "source": "2027 수능 10번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "11번",
+     "source": "2027 수능 11번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "no": "12번",
+     "source": "2027 수능 12번 · 듣기 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": ""
+    },
+    {
+     "no": "13번",
+     "source": "2027 수능 13번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": ""
+    },
+    {
+     "no": "14번",
+     "source": "2027 수능 14번 · 듣기 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "15번",
+     "source": "2027 수능 15번 · 듣기 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": ""
+    },
+    {
+     "no": "16번",
+     "source": "2027 수능 16번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "no": "17번",
+     "source": "2027 수능 17번 · 듣기",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": ""
+    },
+    {
+     "no": "18번",
+     "source": "2027 수능 18번 · 목적",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": ""
+    },
+    {
+     "no": "19번",
+     "source": "2027 수능 19번 · 심경",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "no": "20번",
+     "source": "2027 수능 20번 · 주장",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": ""
+    },
+    {
+     "no": "21번",
+     "source": "2027 수능 21번 · 함축 의미 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": "dragging an anchor = 닻을 끌고 다니는 것 = 발목 잡는 것. 데이터를 상자에 꽁꽁 묶어 두는 게 이제는 회사를 **느리게 만든다**는 뜻이야 → ② 데이터를 비공개로 두어 회사의 발전을 제한하는 것."
+    },
+    {
+     "no": "22번",
+     "source": "2027 수능 22번 · 요지",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": "관찰이든 독서든 **뭘 찾는지 먼저 알고** 읽으면 빠르고 오래 기억한다는 글이야 → ⑤."
+    },
+    {
+     "no": "23번",
+     "source": "2027 수능 23번 · 주제",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": "부모 식물이 겪은 환경이 **자식 식물의 몸**까지 바꾼다(무 예시) → ② 세대를 거친 식물 적응에 대한 환경의 영향."
+    },
+    {
+     "no": "24번",
+     "source": "2027 수능 24번 · 제목",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": "기술(실시간 컴퓨터 예측, 유통 기술) 덕분에 신선 식품이 **전 세계에서** 마트로 온다는 내용 → ⑤ How Freshness Travels Globally with Advanced Technology."
+    },
+    {
+     "no": "25번",
+     "source": "2027 수능 25번 · 도표",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": "⑤ 워싱턴 D.C.는 2023년 13일, 2024년 32일. 32는 13의 3배(39)가 안 돼서 틀린 문장이야. ② 베이징은 48→36으로 유일하게 줄었으니 맞아."
+    },
+    {
+     "no": "26번",
+     "source": "2027 수능 26번 · 내용 일치",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "27번",
+     "source": "2027 수능 27번 · 안내문",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": ""
+    },
+    {
+     "no": "28번",
+     "source": "2027 수능 28번 · 안내문",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "29번",
+     "source": "2027 수능 29번 · 어법",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "30번",
+     "source": "2027 수능 30번 · 어휘 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": "집단 지성은 전문가가 섞여 있을 때만 잘 통한다고 했지? 그 이유는 지능이 개인 능력이라 **더해지지 않기(non-additive)** 때문이야. 그래서 ③ additive가 틀린 말이야."
+    },
+    {
+     "no": "31번",
+     "source": "2027 수능 31번 · 빈칸",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": "작동 과정의 단계마다 조작자가 자기 선택을 **다시 생각해 볼** 기회가 생긴다 → ① reconsider."
+    },
+    {
+     "no": "32번",
+     "source": "2027 수능 32번 · 빈칸",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": "영화는 감독이 '언제, 어떻게 볼지'를 정해 주지만 VR은 관객이 딴 데를 볼 수도 있어 → ① control exactly when and how we see those things."
+    },
+    {
+     "no": "33번",
+     "source": "2027 수능 33번 · 빈칸 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": "문화 차이가 사회 사이에 뚜렷하려면 **한 사회 안에서는** 다들 비슷해야 해 → ⑤ a significant degree of conformity to norm."
+    },
+    {
+     "no": "34번",
+     "source": "2027 수능 34번 · 빈칸 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": "리듬 = 시간 속에서 반복되는 패턴. 그림이 리듬이 되려면 선과 색이 **시간 순서대로 지각되는 패턴**이어야 해 → ③."
+    },
+    {
+     "no": "35번",
+     "source": "2027 수능 35번 · 무관한 문장",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": "온라인 게임·e스포츠가 커진 이유(기술, 소셜·스트리밍, 경제적 보상, 사회적 소속감)를 말하는 글인데 ③은 소셜 미디어 콘텐츠가 다양하다는 얘기라 흐름에서 벗어나."
+    },
+    {
+     "no": "36번",
+     "source": "2027 수능 36번 · 순서",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": "(B) It would also ~ 로 주어진 문장(야생 동물만의 문제가 아니다)을 이어받고, 유럽인은 곤충을 싫어하지만 → (A) However, 전 세계적으로는 곤충 먹는 게 보통 → (C) 구체적 예시(2,000종, 모파니 벌레). 정답 ②."
+    },
+    {
+     "no": "37번",
+     "source": "2027 수능 37번 · 순서 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": "(C) 박물관은 수집가의 부와 지적 능력을 보여 줬다 → (A) 그래서 바깥사람들은 낮은 위치에서만 접근 → (B) 근대에 바뀌었어도 여전히 지식과 소유, 권력, 지위의 관계를 드러낸다. 정답 ④."
+    },
+    {
+     "no": "38번",
+     "source": "2027 수능 38번 · 문장 삽입",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": "주어진 문장 '잠 = 그냥 몸이 쉬는 시간이라고 하면 틀린 말'. 바로 뒤에 '해먹에서 하루 종일 쉬어도 20시간쯤 지나면 잠을 안 자면 상태가 나빠진다'가 그 근거라서 ③ 자리야."
+    },
+    {
+     "no": "39번",
+     "source": "2027 수능 39번 · 문장 삽입 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "40번",
+     "source": "2027 수능 40번 · 요약",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": "광고는 바로 팔기보다 소비자 **태도를 길러(cultivate)** 기대감을 만들고, 그 브랜드를 **한번 써 보게(trials)** 해서 장기 판매로 이어지게 한다 → ②."
+    },
+    {
+     "no": "41번",
+     "source": "2027 수능 41번 · 제목(장문)",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": "지구랑 닮은 행성만 찾는 방식 vs 지구 생명이 오히려 예외일 수 있다는 방식, 두 가지 탐색 논리 → ① Within or Beyond Earth's Rules: The Search for Alien Life."
+    },
+    {
+     "no": "42번",
+     "source": "2027 수능 42번 · 어휘(장문) [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": "(b) 지구와 닮은 행성을 찾는 논리는 '골디락스 존' 개념과 **딱 들어맞아(supports)**. 그런데 contradicts(모순된다)라고 해서 틀렸어 → ②."
+    },
+    {
+     "no": "43번",
+     "source": "2027 수능 43번 · 순서(장문)",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "44번",
+     "source": "2027 수능 44번 · 지칭",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": ""
+    },
+    {
+     "no": "45번",
+     "source": "2027 수능 45번 · 내용 일치(장문)",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    }
+   ],
+   "id": "mock-eng-su27"
+  },
+  {
    "subject": "soc",
    "kind": "book",
    "mock": true,
@@ -8335,6 +8708,179 @@
     }
    ],
    "id": "mock-eth-2706"
+  },
+  {
+   "subject": "soc",
+   "kind": "book",
+   "mock": true,
+   "title": "2027 수능 생활과 윤리",
+   "order": 5,
+   "basedOn": "2027학년도 대학수학능력시험 사회탐구 생활과 윤리 (시험지를 펴놓고 풀기 · 하령이 실전 응시 · 정답표 없이 Claude가 풀어서 채점, 틀린 문항만 해설)",
+   "topicIds": [],
+   "minutes": 30,
+   "questions": [
+    {
+     "no": "1번",
+     "source": "2027 수능 1번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "no": "2번",
+     "source": "2027 수능 2번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": ""
+    },
+    {
+     "no": "3번",
+     "source": "2027 수능 3번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": "칸트 미학: 미적 판단은 **무관심적 만족**이야. 대상의 쓸모나 목적과 상관없이 그냥 아름다워서 좋은 것 → ③."
+    },
+    {
+     "no": "4번",
+     "source": "2027 수능 4번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": "갑 장자는 옳고 그름을 **분별하는 것 자체를 넘어서야** 한다고 봐(②가 거꾸로). 을 불교: 연기, 모든 것이 서로 의존 → 그래서 **자비**를 실천해야 해 → ④."
+    },
+    {
+     "no": "5번",
+     "source": "2027 수능 5번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": "하버마스: 화자는 진리성·정당성·진실성 같은 타당성 주장을 하고, 청자는 '예/아니요'로 입장을 밝혀. 참여자는 모두 **규범의 정당성(당위적 타당성)**을 지향해 → ③. ④처럼 청자의 입장 표명이 필요 없는 발언은 없어."
+    },
+    {
+     "no": "6번",
+     "source": "2027 수능 6번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": ""
+    },
+    {
+     "no": "7번",
+     "source": "2027 수능 7번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": "갑 노직, 을 롤스. B는 갑만 '예'라고 하는 질문이어야 해. 노직: **정당하게 취득·이전한 소유물의 분배는 정의롭다** → ②. ③은 노직도 '항상 부정의'라고 하지 않아."
+    },
+    {
+     "no": "8번",
+     "source": "2027 수능 8번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": ""
+    },
+    {
+     "no": "9번",
+     "source": "2027 수능 9번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": "맹자: 백성은 **항산(일정한 생업)이 있어야 항심(도덕심)**이 생겨. 그래서 군주는 백성이 생업을 바탕으로 항심을 키우게 해야 해 → ③. ④처럼 군주와 본성이 다르다고 하지 않아(성선설)."
+    },
+    {
+     "no": "10번",
+     "source": "2027 수능 10번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": "갑 칸트: 영구 평화를 위한 **평화 연맹**도 자발적 결합이라 전쟁 위험이 완전히 없어지진 않아 → ①. 을 모겐소는 국제 도덕이 권력을 제한할 수 있다고 봐서 ④는 틀려."
+    },
+    {
+     "no": "11번",
+     "source": "2027 수능 11번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": "갑 칸트(인간에 대한 간접적 의무), 을 레오폴드(대지 윤리), 병 테일러(생명 중심). D는 을·병 공통: 둘 다 **특정 종에게만 의무를 지는 건 정당하지 않다**고 봐 → ④."
+    },
+    {
+     "no": "12번",
+     "source": "2027 수능 12번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": "엘리아데: 종교적 인간에게는 우주도 인간 자체도 성스러움의 증거야. **자기 안에서도** 성스러움을 발견해 → ①. ③은 '의례를 통해서만'이 틀려."
+    },
+    {
+     "no": "13번",
+     "source": "2027 수능 13번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": "갑 공자: '삶도 모르는데 어찌 죽음을 알겠느냐'. 죽음을 다 몰라도 **사람의 도리를 다하면 도덕적 삶을 완성**할 수 있어 → ①. 을 장자는 죽음을 기의 흩어짐으로 보고 **순응**하라고 해서 ④가 틀려."
+    },
+    {
+     "no": "14번",
+     "source": "2027 수능 14번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "15번",
+     "source": "2027 수능 15번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "16번",
+     "source": "2027 수능 16번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": ""
+    },
+    {
+     "no": "17번",
+     "source": "2027 수능 17번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": "로크: 정치 권력에 대한 복종의 근거는 **당사자의 동의**뿐이야 → ⑤. 소유권은 동의 없이 침해할 수 없으니 ③은 틀려."
+    },
+    {
+     "no": "18번",
+     "source": "2027 수능 18번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "19번",
+     "source": "2027 수능 19번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": ""
+    },
+    {
+     "no": "20번",
+     "source": "2027 수능 20번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": ""
+    }
+   ],
+   "id": "mock-eth-su27"
   },
   {
    "subject": "hist",
@@ -8854,6 +9400,179 @@
     }
    ],
    "id": "mock-hist-2706"
+  },
+  {
+   "subject": "hist",
+   "kind": "book",
+   "mock": true,
+   "title": "2027 수능 한국사",
+   "order": 5,
+   "basedOn": "2027학년도 대학수학능력시험 한국사 홀수형 (시험지를 펴놓고 풀기 · 하령이 실전 응시 · 정답표 없이 Claude가 풀어서 채점, 틀린 문항만 해설)",
+   "topicIds": [],
+   "minutes": 30,
+   "questions": [
+    {
+     "no": "1번",
+     "source": "2027 수능 1번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "2번",
+     "source": "2027 수능 2번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": "국내성(지안)은 **고구려**의 도성이야. 4군 6진은 조선 세종 때 일. 고구려는 장수왕 때 **평양으로 천도**했어 → ②."
+    },
+    {
+     "no": "3번",
+     "source": "2027 수능 3번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": "우호를 맺고 있던 나라를 하루아침에 멸망시켰다 = **거란이 발해를 멸망**시킨 것. (가)는 거란이고, 고려는 **귀주 대첩**(강감찬)으로 크게 이겼어 → ④. 척화비는 흥선 대원군이야."
+    },
+    {
+     "no": "4번",
+     "source": "2027 수능 4번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": "숙종이 '정의광덕' 시호를 더해 준 사람은 위화도 회군으로 **조선을 건국한 태조 이성계**야 → ①. 경국대전 반포는 성종."
+    },
+    {
+     "no": "5번",
+     "source": "2027 수능 5번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": "(가) 원종이 강화도에서 **개경으로 환도**(1270), (나) 공민왕이 **쌍성총관부 수복**(1356). 그 사이 원 간섭기에는 **권문세족이 농장을 확대**했어 → ④. 북학론은 조선 후기."
+    },
+    {
+     "no": "6번",
+     "source": "2027 수능 6번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": ""
+    },
+    {
+     "no": "7번",
+     "source": "2027 수능 7번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": ""
+    },
+    {
+     "no": "8번",
+     "source": "2027 수능 8번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": "구식 군인 차별 → **임오군란**(왕비 충주 피신). 그 결과 청의 간섭이 심해져서 **조청 상민 수륙 무역 장정**을 맺었어 → ⑤. 형평사는 1923년."
+    },
+    {
+     "no": "9번",
+     "source": "2027 수능 9번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 0,
+     "explain": "갑오군공록 = 동학 농민군을 진압한 기록. (가)는 **동학 농민 운동**이고, 전주 화약 뒤 **집강소**에서 개혁을 추진했어 → ①."
+    },
+    {
+     "no": "10번",
+     "source": "2027 수능 10번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 1,
+     "explain": "민긍호, 이인영 = 정미의병. 의병 연합 부대 **13도 창의군**은 **서울 진공 작전**을 벌였어 → ②. 청산리 전투는 1920년 독립군."
+    },
+    {
+     "no": "11번",
+     "source": "2027 수능 11번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "12번",
+     "source": "2027 수능 12번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": ""
+    },
+    {
+     "no": "13번",
+     "source": "2027 수능 13번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "14번",
+     "source": "2027 수능 14번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": ""
+    },
+    {
+     "no": "15번",
+     "source": "2027 수능 15번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": "암태도 소작 쟁의는 1923년, 일제의 **산미 증식 계획**(1920~1934) 때야 → ④. 메가타 화폐 정리는 1905년."
+    },
+    {
+     "no": "16번",
+     "source": "2027 수능 16번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 3,
+     "explain": "창씨개명, 강제 동원 = 1940년대 전시 체제. 이때 **쌀과 금속류 공출**이 있었어 → ④. 통감부는 1906년."
+    },
+    {
+     "no": "17번",
+     "source": "2027 수능 17번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "18번",
+     "source": "2027 수능 18번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 4,
+     "explain": "브라운 각서(베트남 파병 조건) = **박정희 정부**. 이때 **제1차 경제 개발 5개년 계획**(1962~)이 시행됐어 → ⑤. 금융 실명제는 김영삼 정부."
+    },
+    {
+     "no": "19번",
+     "source": "2027 수능 19번",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": ""
+    },
+    {
+     "no": "20번",
+     "source": "2027 수능 20번 [3점]",
+     "type": "mc",
+     "nChoices": 5,
+     "answer": 2,
+     "explain": "외환 위기 극복, 첫 남북 정상 회담 = **김대중 정부** → **6·15 남북 공동 선언** ③. 남북한 UN 동시 가입은 노태우 정부(1991)."
+    }
+   ],
+   "id": "mock-hist-su27"
   },
   {
    "subject": "kor",

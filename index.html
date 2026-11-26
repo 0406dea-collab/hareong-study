@@ -512,7 +512,7 @@ function viewAttempt(a,x){
     ${q.passage?`<details><summary class="small muted">지문 보기</summary><div class="passage" style="margin-top:8px">${fmt(q.passage)}</div></details>`:""}
     ${q.type==="short"?`<div class="small">내 답: <b>${esc(ans??"(빈칸)")}</b> · 정답: <b>${esc((q.accept||[q.answer])[0])}</b></div>`:
     q.choices?`<div class="choices">${q.choices.map((c,j)=>`<div class="choice ${j===q.answer?"right":(j===ans?"wrong":"")}"><span class="no">${NUM[j]}</span><span>${fmt(c)}${j===ans?` <span class="small muted">(내 답)</span>`:""}</span></div>`).join("")}</div>`:
-    `<div class="small">내 답: <b>${ans==null?"(빈칸)":ans===-1?"틀림 (고른 번호는 안 보여)":NUM[ans]}</b> · 정답: <b>${NUM[q.answer]}</b></div>`}
+    `<div class="small">내 답: <b>${ans==null?"(빈칸)":ans===-1?"틀림 (고른 번호는 안 보여)":NUM[ans]}</b> · 정답: <b>${(NUM[q.answer]??"?")}</b></div>`}
     ${a.marks&&a.marks[i]?`<div><span class="pill new">${esc(a.marks[i])} 표시 (헷갈린 문제)</span></div>`:""}
     ${q.explain?`<div class="explain small">${fmt(q.explain)}</div>`:""}
     ${edit?`<textarea class="memo-in" data-fb="${i}" placeholder="이 문제에 코멘트 (선택)">${esc(pq||"")}</textarea>`:(pq?`<div class="memo"><span class="who">언니가</span>${esc(pq)}</div>`:"")}
