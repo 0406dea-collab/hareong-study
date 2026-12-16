@@ -1,10 +1,13 @@
-"""Usage: python3 combine.py <animal_number> <our_photo> [out.png]
+"""Usage: python3 combine.py <animal_number> <our_photo> [out.png] [--flip]
 동물 사진(위) + 우리 사진(아래)을 같은 크기로 맞춰 세로로 붙임."""
 import sys
 from PIL import Image, ImageOps
 n, photo = sys.argv[1], sys.argv[2]
-out = sys.argv[3] if len(sys.argv) > 3 else f"result_{n}.jpg"
+pos = [a for a in sys.argv[3:] if not a.startswith("--")]
+out = pos[0] if pos else f"result_{n}.jpg"
 top = Image.open(f"animals/animal_{n}.png").convert("RGB")
+if "--flip" in sys.argv:
+    top = ImageOps.mirror(top)  # 동물 좌우 반전
 W = 1440
 top = top.resize((W, round(top.height * W / top.width)), Image.LANCZOS)
 H = top.height
